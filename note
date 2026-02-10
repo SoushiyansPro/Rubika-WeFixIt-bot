@@ -1,0 +1,1308 @@
+  // ==========================
+  // 📱 IPHONE (ALL IMPORTANT MODELS)
+  // ==========================
+  "iphone": {
+    screen: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Pentalobe screwdriver (opens bottom screws)",
+        "Phillips #000 screwdriver (inside screws)",
+        "Plastic pry tool (NEVER use metal)",
+        "Suction cup (lift screen safely)",
+        "Tweezers (small connectors)"
+      ],
+      en: `
+🛑 SAFETY WARNING – READ FIRST
+iPhone screens are connected with fragile ribbon cables.
+Pulling too hard WILL tear them and permanently damage the phone.
+
+📌 BEFORE YOU START
+1️⃣ Power OFF the iPhone completely
+2️⃣ Remove SIM card tray
+3️⃣ Work on a clean, flat, non-metal surface
+4️⃣ Wash and dry your hands
+
+🧰 TOOLS EXPLAINED
+• Plastic tools prevent short circuits
+• Metal tools can kill your phone instantly
+
+🔧 STEP-BY-STEP SCREEN REPAIR
+1️⃣ Remove the two bottom pentalobe screws
+2️⃣ Place suction cup near the bottom edge
+3️⃣ Gently pull up until a small gap forms
+4️⃣ Insert plastic pry tool – DO NOT FORCE
+5️⃣ Open screen like a book (do NOT pull away)
+6️⃣ Disconnect the battery FIRST
+7️⃣ Disconnect screen cables carefully
+8️⃣ Replace screen and reconnect cables
+9️⃣ Reconnect battery LAST
+🔟 Close screen and install screws
+
+⚠️ COMMON MISTAKES (DO NOT DO)
+❌ Pulling screen straight up
+❌ Using metal tools
+❌ Forgetting battery disconnection
+
+✅ AFTER REPAIR CHECK
+✔ Touch works everywhere
+✔ No lines or flicker
+✔ Face ID / Touch ID works
+`,
+      fa: `
+🛑 هشدار ایمنی
+کابل‌های صفحه‌نمایش آیفون بسیار حساس هستند و با کشیدن زیاد پاره می‌شوند.
+
+📌 قبل از شروع
+گوشی را خاموش کنید و سیم‌کارت را خارج کنید.
+
+🔧 مراحل تعمیر
+صفحه را آرام باز کنید، اول باتری را قطع کنید، سپس صفحه را جدا کنید.
+
+⚠️ اشتباهات رایج
+استفاده از ابزار فلزی = خرابی کامل
+`
+    },
+
+    battery: {
+      difficulty: "🔴 Hard",
+      time: "60–120 minutes",
+      tools: [
+        "Pentalobe screwdriver",
+        "Plastic pry tool",
+        "Battery adhesive strips",
+        "Safety glasses (recommended)"
+      ],
+      en: `
+🛑 EXTREME WARNING – BATTERY HAZARD
+Lithium batteries can EXPLODE if punctured.
+If battery is swollen, STOP IMMEDIATELY.
+
+📌 BEFORE YOU START
+1️⃣ Power OFF phone
+2️⃣ Discharge battery below 25%
+3️⃣ Never use sharp objects
+
+🔧 STEP-BY-STEP BATTERY REPLACEMENT
+1️⃣ Open phone carefully
+2️⃣ Disconnect battery FIRST
+3️⃣ Slowly pull adhesive strips
+4️⃣ If stuck, add small alcohol drops (NOT WATER)
+5️⃣ Install new battery WITHOUT bending
+6️⃣ Reconnect battery LAST
+
+❌ NEVER DO THIS
+❌ Puncture battery
+❌ Heat battery
+❌ Bend battery
+
+✅ AFTER REPAIR
+✔ Phone boots
+✔ Battery percentage rises
+✔ No heat or smell
+`,
+      fa: `
+🛑 هشدار بسیار مهم
+باتری لیتیومی در صورت سوراخ شدن ممکن است منفجر شود.
+
+اگر باتری باد کرده است، ادامه ندهید.
+`
+    }
+  },
+
+  // ==========================
+  // 📱 GOOGLE PIXEL (ALL MODELS)
+  // ==========================
+  "pixel": {
+    screen: {
+      difficulty: "🟡 Medium",
+      time: "45–75 minutes",
+      tools: [
+        "Heat gun or hair dryer (low heat)",
+        "Plastic pry tool",
+        "Suction cup"
+      ],
+      en: `
+🛑 WARNING
+Pixel screens are glued. Excess heat will DAMAGE OLED.
+
+📌 BEFORE YOU START
+Use LOW heat only. If screen gets too hot to touch, STOP.
+
+🔧 STEPS
+1️⃣ Heat edges slowly
+2️⃣ Insert plastic card gently
+3️⃣ Work around edges
+4️⃣ Disconnect battery first
+5️⃣ Replace screen and reseal
+
+⚠️ COMMON ERRORS
+❌ Overheating screen
+❌ Metal blades
+`,
+      fa: `
+هشدار: صفحه پیکسل چسبی است. گرمای زیاد باعث خرابی می‌شود.
+`
+    }
+  },
+
+  // ==========================
+  // 📱 SAMSUNG (IMPORTANT MODELS)
+  // ==========================
+  "samsung": {
+    battery: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Heat gun",
+        "Plastic card",
+        "Phillips screwdriver"
+      ],
+      en: `
+🛑 WARNING
+Samsung backs are glass and break easily.
+
+📌 STEPS
+1️⃣ Heat back panel
+2️⃣ Slide plastic card
+3️⃣ Disconnect battery
+4️⃣ Replace battery carefully
+`,
+      fa: `
+در سامسونگ قاب پشتی شیشه‌ای است و به راحتی می‌شکند.
+`
+    }
+  },
+
+  // ==========================
+  // 📱 XIAOMI / ONEPLUS / HUAWEI (GENERIC SAFE GUIDES)
+  // ==========================
+  "xiaomi": { screen: { en: "Full iFixit-level guide coming in PART 2" } },
+  "oneplus": { battery: { en: "Full iFixit-level guide coming in PART 2" } },
+  "huawei": { screen: { en: "Full iFixit-level guide coming in PART 2" } }
+};
+// ==========================
+// 💻 LAPTOPS — HP / DELL / LENOVO / ASUS / GIGABYTE / MACBOOK
+// ==========================
+
+Object.assign(guides, {
+
+  // --------------------------
+  // 💻 HP LAPTOPS
+  // --------------------------
+  "hp-laptop": {
+    screen: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Phillips screwdriver (#0 or #00)",
+        "Plastic pry tool",
+        "Tweezers",
+        "Anti-static wrist strap (recommended)"
+      ],
+      en: `
+🛑 SAFETY FIRST
+Laptop screens are fragile and connected by ONE thin cable.
+Pulling too hard = dead screen.
+
+📌 BEFORE YOU START
+1️⃣ Shut down laptop completely
+2️⃣ Unplug charger
+3️⃣ Hold power button 10 seconds (discharge)
+4️⃣ Remove battery if removable
+
+🔧 STEP-BY-STEP (HP SCREEN)
+1️⃣ Remove rubber screw covers
+2️⃣ Unscrew bezel screws
+3️⃣ Gently pry bezel with plastic tool
+4️⃣ Tilt screen forward
+5️⃣ Disconnect display cable (tape first!)
+6️⃣ Install new screen
+7️⃣ Reconnect cable firmly
+8️⃣ Test BEFORE closing
+
+❌ COMMON NOOB MISTAKES
+❌ Forgetting tape on display cable
+❌ Touching screen electronics
+❌ Closing laptop without testing
+
+✅ SUCCESS CHECK
+✔ Backlight works
+✔ No flicker
+✔ Correct resolution
+`,
+      fa: `
+هشدار: کابل صفحه لپ‌تاپ بسیار نازک است.
+قبل از بستن کامل حتما تست کنید.
+`
+    },
+
+    battery: {
+      difficulty: "🟢 Easy",
+      time: "15–30 minutes",
+      tools: ["Phillips screwdriver"],
+      en: `
+🔋 HP BATTERY REPLACEMENT
+
+📌 STEPS
+1️⃣ Power off & unplug
+2️⃣ Remove bottom screws
+3️⃣ Disconnect battery cable
+4️⃣ Remove battery screws
+5️⃣ Replace with identical model
+
+⚠️ WARNING
+Wrong battery voltage = motherboard damage
+`,
+      fa: `
+حتماً باتری هم‌مدل استفاده کنید.
+`
+    }
+  },
+
+  // --------------------------
+  // 💻 DELL LAPTOPS
+  // --------------------------
+  "dell-laptop": {
+    battery: {
+      difficulty: "🟢 Easy",
+      time: "20–40 minutes",
+      tools: ["Phillips screwdriver", "Plastic pry tool"],
+      en: `
+🔋 DELL INTERNAL BATTERY GUIDE
+
+📌 BEFORE
+Disable battery in BIOS if possible.
+
+🔧 STEPS
+1️⃣ Remove bottom cover
+2️⃣ Disconnect battery cable
+3️⃣ Unscrew battery
+4️⃣ Install new battery
+5️⃣ Reconnect cable LAST
+
+❌ DO NOT
+❌ Pull cable by wires
+`,
+      fa: `
+کابل باتری را از سوکت بکشید، نه از سیم.
+`
+    }
+  },
+
+  // --------------------------
+  // 💻 LENOVO LAPTOPS
+  // --------------------------
+  "lenovo-laptop": {
+    keyboard: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: ["Phillips screwdriver", "Plastic pry tool"],
+      en: `
+⌨️ LENOVO KEYBOARD REPLACEMENT
+
+🛑 WARNING
+Keyboard ribbon cables are VERY fragile.
+
+📌 STEPS
+1️⃣ Remove back cover
+2️⃣ Disconnect battery
+3️⃣ Locate keyboard ribbon
+4️⃣ Lift locking flap (VERY gently)
+5️⃣ Slide ribbon out
+6️⃣ Replace keyboard
+7️⃣ Lock ribbon back
+
+❌ NEVER FORCE THE FLAP
+`,
+      fa: `
+زبانه قفل کابل کیبورد را به آرامی بالا بزنید.
+`
+    }
+  },
+
+  // --------------------------
+  // 💻 ASUS LAPTOPS
+  // --------------------------
+  "asus-laptop": {
+    fan: {
+      difficulty: "🟡 Medium",
+      time: "30–60 minutes",
+      tools: ["Phillips screwdriver", "Compressed air"],
+      en: `
+🌪️ ASUS FAN CLEAN / REPLACE
+
+📌 WHY THIS MATTERS
+Dust = heat = CPU death.
+
+🔧 STEPS
+1️⃣ Remove bottom cover
+2️⃣ Disconnect battery
+3️⃣ Unscrew fan
+4️⃣ Clean with air (NOT vacuum)
+5️⃣ Reinstall fan
+6️⃣ Apply new thermal paste if needed
+
+⚠️ NEVER spin fan with air
+`,
+      fa: `
+چرخاندن فن با باد باعث خرابی آن می‌شود.
+`
+    }
+  },
+
+  // --------------------------
+  // 💻 GIGABYTE (GAMING LAPTOPS)
+  // --------------------------
+  "gigabyte-laptop": {
+    thermal: {
+      difficulty: "🔴 Hard",
+      time: "90–150 minutes",
+      tools: [
+        "Phillips screwdriver",
+        "Isopropyl alcohol (90%+)",
+        "Thermal paste"
+      ],
+      en: `
+🔥 THERMAL PASTE REPLACEMENT
+
+🛑 HIGH RISK
+Incorrect paste = overheating.
+
+📌 STEPS
+1️⃣ Remove cooling assembly
+2️⃣ Clean old paste COMPLETELY
+3️⃣ Apply pea-sized new paste
+4️⃣ Reinstall heatsink evenly
+
+❌ TOO MUCH PASTE = BAD
+`,
+      fa: `
+خمیر زیاد باعث داغی بیشتر می‌شود.
+`
+    }
+  },
+
+  // --------------------------
+  // 💻 MACBOOK (INTEL + M1/M2)
+  // --------------------------
+  "macbook": {
+    battery: {
+      difficulty: "🔴 Hard",
+      time: "120–180 minutes",
+      tools: [
+        "Pentalobe screwdriver",
+        "Tri-point screwdriver",
+        "Plastic cards",
+        "Isopropyl alcohol"
+      ],
+      en: `
+🍎 MACBOOK BATTERY – EXTREME CARE
+
+🛑 DANGER
+Glued lithium cells. Fire risk.
+
+📌 BEFORE
+Work slowly. No metal tools.
+
+🔧 STEPS
+1️⃣ Remove bottom cover
+2️⃣ Disconnect battery board cable
+3️⃣ Apply alcohol under cells
+4️⃣ Lift cells VERY slowly
+5️⃣ Install new battery
+6️⃣ Test BEFORE sealing
+
+❌ STOP if battery bends
+`,
+      fa: `
+باتری مک‌بوک چسبی است و خطر آتش‌سوزی دارد.
+`
+    }
+  }
+
+});
+// ==========================
+// 🎮 PART 3 — CONSOLES & CONTROLLERS (NOOB-SAFE, iFixit STYLE)
+// ==========================
+
+Object.assign(guides, {
+
+  // ======================
+  // 🎮 PLAYSTATION
+  // ======================
+  "playstation": {
+
+    overheating: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Phillips screwdriver",
+        "Torx T8 (security)",
+        "Compressed air",
+        "Isopropyl alcohol (90%+)",
+        "Thermal paste",
+        "Soft brush"
+      ],
+      en: `
+🛑 SAFETY WARNING
+Unplug console completely. Let it cool for 30 minutes before opening.
+Static electricity can damage components.
+
+📌 BEFORE YOU START
+1️⃣ Power off fully (not rest mode)
+2️⃣ Unplug ALL cables
+3️⃣ Work on a clean table
+4️⃣ Ground yourself (touch metal)
+
+🔧 STEP-BY-STEP (OVERHEATING FIX)
+1️⃣ Remove outer panels slowly
+2️⃣ Unscrew internal shield
+3️⃣ Disconnect fan cable gently
+4️⃣ Remove fan and heatsink
+5️⃣ Clean dust using compressed air (short bursts)
+6️⃣ Clean old thermal paste with alcohol
+7️⃣ Apply pea-sized new thermal paste
+8️⃣ Reassemble in reverse order
+
+⚠️ COMMON MISTAKES
+❌ Using vacuum cleaner (static damage)
+❌ Too much thermal paste
+❌ Forgetting fan cable
+
+✅ AFTER REPAIR CHECK
+✔ Fan spins quietly
+✔ Console no longer shuts down
+✔ Temperature reduced
+`,
+      fa: `
+هشدار: قبل از باز کردن دستگاه، کاملاً خنک شود.
+تمیزکاری نادرست باعث خرابی مادربرد می‌شود.
+`
+    },
+
+    disk: {
+      difficulty: "🟢 Easy",
+      time: "10–20 minutes",
+      tools: ["Phillips screwdriver"],
+      en: `
+💿 DISK DRIVE NOT READING
+
+📌 QUICK CHECKS
+1️⃣ Try another disk
+2️⃣ Clean disk surface
+3️⃣ Restart console
+
+🔧 HARDWARE CHECK
+1️⃣ Remove top panel
+2️⃣ Check disk drive cable
+3️⃣ Re-seat connector
+4️⃣ Test again
+
+❌ DO NOT
+❌ Insert damaged disks
+`,
+      fa: `
+ابتدا دیسک سالم را تست کنید.
+`
+    }
+  },
+
+  // ======================
+  // 🎮 XBOX
+  // ======================
+  "xbox": {
+
+    power: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Torx T8 / T10",
+        "Plastic pry tool",
+        "Multimeter (optional)"
+      ],
+      en: `
+⚡ XBOX POWER ISSUE (NO TURN ON)
+
+🛑 WARNING
+Power supply capacitors can hold charge.
+
+📌 STEPS
+1️⃣ Unplug console for 30 minutes
+2️⃣ Remove outer shell carefully
+3️⃣ Inspect power supply connections
+4️⃣ Re-seat all cables
+5️⃣ Check for burnt smell or marks
+
+❌ STOP IF
+❌ You see liquid damage
+❌ Burnt components
+
+✅ SUCCESS
+✔ Power light turns on
+`,
+      fa: `
+اگر بوی سوختگی دیدید، ادامه ندهید.
+`
+    },
+
+    overheating: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Torx screwdriver",
+        "Compressed air",
+        "Thermal paste"
+      ],
+      en: `
+🔥 XBOX OVERHEATING FIX
+
+📌 SAME PRINCIPLES AS PLAYSTATION
+Clean fan + replace thermal paste.
+
+⚠️ DO NOT BLOCK AIR VENTS
+`,
+      fa: `
+مسیر خروج هوا را مسدود نکنید.
+`
+    }
+  },
+
+  // ======================
+  // 🎮 NINTENDO (SWITCH / DS)
+  // ======================
+  "nintendo": {
+
+    joycon_drift: {
+      difficulty: "🟢 Easy",
+      time: "20–40 minutes",
+      tools: [
+        "Tri-wing screwdriver",
+        "Phillips screwdriver",
+        "Contact cleaner",
+        "Tweezers"
+      ],
+      en: `
+🕹️ JOY-CON DRIFT FIX
+
+🛑 WARNING
+Ribbon cables tear easily.
+
+📌 STEPS
+1️⃣ Remove back screws
+2️⃣ Open Joy-Con slowly
+3️⃣ Disconnect battery
+4️⃣ Spray contact cleaner under joystick
+5️⃣ Move stick in circles
+6️⃣ Let dry 10 minutes
+7️⃣ Reassemble
+
+❌ DO NOT
+❌ Pull ribbon cable
+`,
+      fa: `
+کابل فلت جوی‌کان بسیار حساس است.
+`
+    },
+
+    battery: {
+      difficulty: "🟢 Easy",
+      time: "20–30 minutes",
+      tools: ["Tri-wing screwdriver"],
+      en: `
+🔋 NINTENDO BATTERY REPLACEMENT
+
+📌 STEPS
+1️⃣ Power off device
+2️⃣ Remove back cover
+3️⃣ Disconnect battery
+4️⃣ Replace with same model
+
+⚠️ WRONG BATTERY = FIRE RISK
+`,
+      fa: `
+حتماً باتری هم‌مدل استفاده کنید.
+`
+    }
+  },
+
+  // ======================
+  // 🎮 CONTROLLERS (ALL TYPES)
+  // ======================
+  "controller": {
+
+    buttons: {
+      difficulty: "🟢 Easy",
+      time: "15–30 minutes",
+      tools: [
+        "Phillips screwdriver",
+        "Isopropyl alcohol",
+        "Cotton swabs"
+      ],
+      en: `
+🎮 CONTROLLER BUTTONS NOT WORKING
+
+📌 CAUSE
+Dirt, sweat, liquid residue.
+
+🔧 STEPS
+1️⃣ Open controller carefully
+2️⃣ Remove rubber button pads
+3️⃣ Clean contacts with alcohol
+4️⃣ Let dry completely
+5️⃣ Reassemble
+
+❌ NEVER WASH WITH WATER
+`,
+      fa: `
+برد کنترلر را با آب نشویید.
+`
+    },
+
+    stick_drift: {
+      difficulty: "🟡 Medium",
+      time: "40–90 minutes",
+      tools: [
+        "Soldering iron (advanced)",
+        "Replacement joystick module"
+      ],
+      en: `
+🕹️ ANALOG STICK DRIFT (ADVANCED)
+
+🛑 WARNING
+Requires soldering. Beginners should STOP here.
+
+📌 BASIC FIX
+Try contact cleaner first.
+
+🔧 ADVANCED FIX
+1️⃣ Desolder old joystick
+2️⃣ Install new module
+3️⃣ Solder carefully
+4️⃣ Test before closing
+
+❌ IF YOU ARE A NOOB
+Take it to a repair shop.
+`,
+      fa: `
+در صورت نداشتن مهارت لحیم‌کاری، ادامه ندهید.
+`
+    }
+  }
+
+});
+// ==========================
+// 🍓 PART 4 — RASPBERRY PI (4 / 5 / 400 / CM)
+// ==========================
+
+Object.assign(guides, {
+
+  // ======================
+  // 🍓 RASPBERRY PI 4
+  // ======================
+  "raspberry-pi-4": {
+
+    no_boot: {
+      difficulty: "🟢 Easy",
+      time: "15–30 minutes",
+      tools: [
+        "Another computer",
+        "SD card reader",
+        "Official Raspberry Pi power supply"
+      ],
+      en: `
+🛑 SAFETY WARNING
+Never power the Pi with unstable chargers.
+Under-voltage can corrupt the SD card.
+
+📌 COMMON CAUSES
+• Corrupted SD card
+• Wrong power supply
+• Bad HDMI cable
+
+🔧 STEP-BY-STEP FIX
+1️⃣ Remove SD card
+2️⃣ Re-flash OS using Raspberry Pi Imager
+3️⃣ Use OFFICIAL power supply (5V 3A)
+4️⃣ Try different HDMI cable
+5️⃣ Try HDMI port closest to USB-C
+
+⚠️ DO NOT
+❌ Hot-plug SD card
+❌ Use phone chargers
+
+✅ SUCCESS CHECK
+✔ Green LED blinks
+✔ HDMI output visible
+`,
+      fa: `
+از آداپتور رسمی استفاده کنید.
+ولتاژ نامناسب باعث خرابی کارت حافظه می‌شود.
+`
+    },
+
+    overheating: {
+      difficulty: "🟢 Easy",
+      time: "10–20 minutes",
+      tools: [
+        "Heatsinks",
+        "Fan (optional)",
+        "Thermal tape"
+      ],
+      en: `
+🔥 RPI 4 OVERHEATING
+
+📌 SYMPTOMS
+• CPU throttling
+• Lag
+• Temperature warnings
+
+🔧 FIX
+1️⃣ Install heatsinks
+2️⃣ Add fan or ventilated case
+3️⃣ Do NOT enclose without airflow
+
+❌ NEVER
+❌ Cover Pi without cooling
+`,
+      fa: `
+حتماً خنک‌کننده نصب کنید.
+`
+    }
+  },
+
+  // ======================
+  // 🍓 RASPBERRY PI 5
+  // ======================
+  "raspberry-pi-5": {
+
+    power: {
+      difficulty: "🟢 Easy",
+      time: "10–15 minutes",
+      tools: [
+        "Official USB-C PD power supply"
+      ],
+      en: `
+⚡ RASPBERRY PI 5 POWER ISSUES
+
+🛑 IMPORTANT
+Pi 5 requires USB-C PD (higher current).
+
+📌 FIX
+1️⃣ Use official Pi 5 power supply
+2️⃣ Avoid cheap USB-C cables
+3️⃣ Check power LED
+
+❌ WRONG PSU = NO BOOT
+`,
+      fa: `
+پاور نامناسب باعث روشن نشدن دستگاه می‌شود.
+`
+    },
+
+    no_display: {
+      difficulty: "🟢 Easy",
+      time: "15–30 minutes",
+      tools: [
+        "HDMI cable",
+        "Another monitor"
+      ],
+      en: `
+🖥️ NO DISPLAY ON PI 5
+
+📌 STEPS
+1️⃣ Use HDMI0 port
+2️⃣ Try different monitor
+3️⃣ Force HDMI mode in config.txt
+
+⚠️ BAD CABLE = BLACK SCREEN
+`,
+      fa: `
+کابل HDMI خراب باعث تصویر ندادن می‌شود.
+`
+    }
+  },
+
+  // ======================
+  // 🍓 RASPBERRY PI 400
+  // ======================
+  "raspberry-pi-400": {
+
+    keyboard: {
+      difficulty: "🟢 Easy",
+      time: "20–40 minutes",
+      tools: [
+        "Phillips screwdriver",
+        "Compressed air"
+      ],
+      en: `
+⌨️ PI 400 KEYBOARD NOT WORKING
+
+📌 CAUSE
+Dust or liquid inside keyboard.
+
+🔧 FIX
+1️⃣ Unplug device
+2️⃣ Open back carefully
+3️⃣ Clean with compressed air
+4️⃣ Let dry fully
+
+❌ LIQUID DAMAGE = STOP
+`,
+      fa: `
+در صورت آب‌خوردگی ادامه ندهید.
+`
+    }
+  },
+
+  // ======================
+  // 🍓 RASPBERRY PI COMPUTE MODULE
+  // ======================
+  "raspberry-pi-cm": {
+
+    flashing: {
+      difficulty: "🟡 Medium",
+      time: "30–60 minutes",
+      tools: [
+        "Another computer",
+        "USB cable",
+        "rpiboot tool"
+      ],
+      en: `
+🧠 COMPUTE MODULE FLASHING
+
+🛑 WARNING
+Wrong flashing can brick the module.
+
+📌 STEPS
+1️⃣ Install rpiboot
+2️⃣ Connect CM to host PC
+3️⃣ Flash OS carefully
+4️⃣ Do NOT disconnect during flashing
+
+❌ INTERRUPTING = BRICK
+`,
+      fa: `
+قطع اتصال هنگام فلش باعث خرابی دائمی می‌شود.
+`
+    }
+  }
+
+});
+// ==========================
+// 📱 PART 5 — PHONES (ALL MAJOR BRANDS)
+// ==========================
+
+Object.assign(guides, {
+
+  // ======================
+  // 🍎 IPHONE (IMPORTANT MODELS)
+  // ======================
+  "iphone": {
+
+    screen: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Pentalobe screwdriver",
+        "Phillips screwdriver",
+        "Plastic pry tool",
+        "Suction cup",
+        "Tweezers"
+      ],
+      en: `
+🛑 EXTREME CARE WARNING
+iPhone screens are glued and connected by VERY fragile cables.
+Pulling too hard = permanent damage.
+
+📌 BEFORE YOU START
+1️⃣ Power OFF iPhone
+2️⃣ Remove SIM card
+3️⃣ Discharge battery below 25%
+4️⃣ Work on non-metal table
+
+🔧 STEP-BY-STEP (SCREEN)
+1️⃣ Remove bottom pentalobe screws
+2️⃣ Use suction cup to lift screen slightly
+3️⃣ Insert plastic pry tool (NOT METAL)
+4️⃣ Open screen like a book (do NOT pull)
+5️⃣ Disconnect battery FIRST
+6️⃣ Disconnect display cables
+7️⃣ Install new screen
+8️⃣ Reconnect cables
+9️⃣ Reconnect battery LAST
+🔟 Test BEFORE sealing
+
+⚠️ COMMON NOOB MISTAKES
+❌ Forgetting battery first
+❌ Pulling screen hard
+❌ Touching Face ID sensors
+
+✅ SUCCESS CHECK
+✔ Touch works everywhere
+✔ True Tone (if transferred)
+✔ No lines or flicker
+`,
+      fa: `
+صفحه آیفون بسیار حساس است.
+ابتدا باتری را قطع کنید، سپس کابل صفحه.
+`
+    },
+
+    battery: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Pentalobe screwdriver",
+        "Plastic cards",
+        "Isopropyl alcohol"
+      ],
+      en: `
+🔋 IPHONE BATTERY REPLACEMENT
+
+🛑 FIRE RISK WARNING
+Lithium batteries can explode if punctured or bent.
+
+📌 STEPS
+1️⃣ Open phone carefully
+2️⃣ Disconnect battery connector
+3️⃣ Pull adhesive tabs SLOWLY
+4️⃣ If stuck, use alcohol
+5️⃣ NEVER bend battery
+6️⃣ Install new battery
+7️⃣ Test before closing
+
+❌ STOP IF
+❌ Battery swells
+❌ You smell chemicals
+`,
+      fa: `
+باتری را خم نکنید.
+در صورت باد کردن، ادامه ندهید.
+`
+    }
+  },
+
+  // ======================
+  // 📱 SAMSUNG (IMPORTANT SERIES)
+  // ======================
+  "samsung": {
+
+    screen: {
+      difficulty: "🔴 Hard",
+      time: "90–150 minutes",
+      tools: [
+        "Heat gun or hair dryer",
+        "Plastic pry tools",
+        "Phillips screwdriver",
+        "Isopropyl alcohol"
+      ],
+      en: `
+🛑 HIGH RISK
+Samsung screens are GLUED strongly.
+Too much heat = AMOLED burn.
+
+📌 BEFORE
+1️⃣ Heat edges gently (NOT HOT)
+2️⃣ Use plastic tools only
+
+🔧 STEPS
+1️⃣ Heat back cover
+2️⃣ Pry slowly around edges
+3️⃣ Disconnect battery
+4️⃣ Remove internal shields
+5️⃣ Disconnect screen cable
+6️⃣ Replace screen carefully
+
+❌ COMMON MISTAKES
+❌ Overheating glass
+❌ Cracking AMOLED
+`,
+      fa: `
+گرمای زیاد باعث سوختن صفحه AMOLED می‌شود.
+`
+    },
+
+    battery: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Heat source",
+        "Plastic pry tool"
+      ],
+      en: `
+🔋 SAMSUNG BATTERY FIX
+
+📌 GLUED BATTERY
+Alcohol helps loosen adhesive.
+
+⚠️ NEVER PUNCTURE
+`,
+      fa: `
+باتری سامسونگ چسبی است.
+`
+    }
+  },
+
+  // ======================
+  // 📱 GOOGLE PIXEL (ALL VERSIONS)
+  // ======================
+  "pixel": {
+
+    battery: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Heat source",
+        "Plastic pry tool",
+        "Isopropyl alcohol"
+      ],
+      en: `
+🔋 PIXEL BATTERY REPLACEMENT
+
+🛑 WARNING
+Pixel screens crack easily.
+
+📌 STEPS
+1️⃣ Heat edges
+2️⃣ Lift screen gently
+3️⃣ Disconnect battery
+4️⃣ Remove battery with alcohol
+5️⃣ Install new one
+
+❌ DO NOT FORCE SCREEN
+`,
+      fa: `
+صفحه پیکسل بسیار شکننده است.
+`
+    }
+  },
+
+  // ======================
+  // 📱 XIAOMI
+  // ======================
+  "xiaomi": {
+
+    screen: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Heat source",
+        "Plastic pry tool"
+      ],
+      en: `
+📱 XIAOMI SCREEN FIX
+
+📌 NOTE
+Most Xiaomi phones open from the BACK.
+
+🔧 STEPS
+1️⃣ Heat back cover
+2️⃣ Pry gently
+3️⃣ Disconnect battery
+4️⃣ Replace screen
+
+❌ DO NOT OPEN FROM FRONT
+`,
+      fa: `
+بیشتر گوشی‌های شیائومی از پشت باز می‌شوند.
+`
+    }
+  },
+
+  // ======================
+  // 📱 ONEPLUS
+  // ======================
+  "oneplus": {
+
+    battery: {
+      difficulty: "🟡 Medium",
+      time: "45–90 minutes",
+      tools: [
+        "Heat source",
+        "Plastic pry tool"
+      ],
+      en: `
+🔋 ONEPLUS BATTERY GUIDE
+
+📌 GLUED BACK
+Open slowly to avoid cracking glass.
+
+❌ NEVER USE METAL TOOLS
+`,
+      fa: `
+از ابزار فلزی استفاده نکنید.
+`
+    }
+  },
+
+  // ======================
+  // 📱 HUAWEI
+  // ======================
+  "huawei": {
+
+    charging: {
+      difficulty: "🟡 Medium",
+      time: "60–120 minutes",
+      tools: [
+        "Heat source",
+        "Phillips screwdriver",
+        "Replacement charging port"
+      ],
+      en: `
+⚡ HUAWEI NOT CHARGING
+
+📌 CAUSES
+• Dirty port
+• Damaged flex cable
+
+🔧 STEPS
+1️⃣ Clean port carefully
+2️⃣ Open phone
+3️⃣ Replace charging flex
+
+❌ DO NOT POKE WITH METAL
+`,
+      fa: `
+پورت شارژ را با سوزن تمیز نکنید.
+`
+    }
+  }
+
+});
+// ==========================
+// 🧯 PART 6 — GLOBAL SAFETY NOTES + HELPER FUNCTIONS
+// (MANDATORY — DO NOT REMOVE)
+// ==========================
+
+// ----------
+// 🚨 GLOBAL SAFETY MESSAGE (shown before ANY guide)
+// ----------
+const GLOBAL_SAFETY = {
+  en: `
+⚠️ IMPORTANT SAFETY NOTICE (READ CAREFULLY)
+
+• You are working with ELECTRONICS.
+• Batteries can catch fire or explode.
+• Screens can shatter and cause injury.
+• If you feel unsure at ANY step — STOP.
+
+👉 This guide is for EDUCATIONAL PURPOSES.
+👉 You take FULL responsibility for your repair.
+
+If your device:
+❌ smells burnt
+❌ has liquid damage
+❌ has a swollen battery
+❌ gets extremely hot
+
+STOP IMMEDIATELY and take it to a repair shop.
+`,
+  fa: `
+⚠️ هشدار ایمنی مهم (حتماً بخوانید)
+
+• شما با قطعات الکترونیکی کار می‌کنید.
+• باتری ممکن است آتش بگیرد یا منفجر شود.
+• صفحه‌نمایش می‌تواند بشکند و آسیب بزند.
+• اگر در هر مرحله شک داشتید، ادامه ندهید.
+
+در صورت بوی سوختگی، باد کردن باتری یا داغ شدن شدید،
+تعمیر را متوقف کنید.
+`
+};
+
+// ----------
+// 🧠 COMMON TOOLS EXPLAINER (NOOB-FRIENDLY)
+// ----------
+const TOOL_EXPLAINER = {
+  "Phillips screwdriver": "Standard cross screwdriver used in most electronics.",
+  "Pentalobe screwdriver": "Special Apple screwdriver. Normal screws will NOT work.",
+  "Tri-wing screwdriver": "Used in Nintendo and some laptops.",
+  "Plastic pry tool": "Safe for opening devices. Metal tools can short circuits.",
+  "Isopropyl alcohol": "Used to clean adhesive and electronics. Use 90% or higher.",
+  "Heat gun": "Used to soften glue. Hair dryer is safer for beginners.",
+  "Compressed air": "Removes dust. Short bursts only.",
+  "Thermal paste": "Transfers heat from CPU to heatsink."
+};
+
+// ----------
+// 🛑 DANGER LEVEL CLASSIFIER
+// ----------
+function getDangerLevel(guide) {
+  if (!guide || !guide.tools) return "🟢 Low";
+
+  if (guide.tools.includes("Heat gun") ||
+      guide.tools.includes("Soldering iron") ||
+      guide.tools.includes("Thermal paste")) {
+    return "🔴 HIGH RISK";
+  }
+
+  if (guide.tools.includes("Isopropyl alcohol") ||
+      guide.tools.includes("Plastic pry tool")) {
+    return "🟡 MEDIUM RISK";
+  }
+
+  return "🟢 LOW RISK";
+}
+
+// ----------
+// 🧠 PRE-REPAIR CHECKLIST (AUTO)
+// ----------
+function preRepairChecklist(device, problem) {
+  return `
+🔍 PRE-REPAIR CHECKLIST
+
+Device: ${device}
+Problem: ${problem}
+
+✔ Device is powered OFF
+✔ Battery disconnected (if applicable)
+✔ Correct tools ready
+✔ Clean workspace
+✔ No liquids nearby
+
+If ANY box is not checked — STOP.
+`;
+}               // all devices + problems
+
+// ----------
+// 🧠 GUIDE FORMATTER (SAFE OUTPUT)
+// ----------
+function formatGuideOutput(device, problem, guide, lang = "en") {
+  if (!guide) {
+    return lang === "fa"
+      ? "❌ راهنمایی برای این گزینه پیدا نشد."
+      : "❌ No guide found for this selection.";
+  }
+
+  const danger = getDangerLevel(guide);
+  const safety = GLOBAL_SAFETY[lang] || GLOBAL_SAFETY.en;
+  const checklist = preRepairChecklist(device, problem);
+
+  return `
+${safety}
+
+${checklist}
+
+⚠️ DANGER LEVEL: ${danger}
+
+🧰 TOOLS NEEDED
+${guide.tools.map(t => `• ${t} — ${TOOL_EXPLAINER[t] || ""}`).join("\n")}
+
+📘 GUIDE
+${guide[lang] || guide.en}
+`;
+}
+
+// ----------
+// 🌍 LANGUAGE HELPER
+// ----------
+function normalizeLang(input) {
+  if (input === "fa" || input === "فارسی") return "fa";
+  return "en"
+  // ----------
+  // 🧪 EXPORTS (DO NOT REMOVE)
+  // ----------
+  module.exports.GLOBAL_SAFETY = GLOBAL_SAFETY;
+  module.exports.formatGuideOutput = formatGuideOutput;
+  module.exports.normalizeLang = normalizeLang;
